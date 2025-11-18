@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyExpenseTracker</string>
+    <string name="total_expense">Total Pengeluaran</string>
+    <string name="add_expense">Tambah Transaksi</string>
+    <string name="edit_expense">Edit Transaksi</string>
+    <string name="delete_expense">Hapus Transaksi</string>
+    <string name="expense_name">Nama Transaksi</string>
+    <string name="amount">Nominal (Rp)</string>
+    <string name="category">Kategori</string>
+    <string name="date">Tanggal</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete_confirmation">Apakah Anda yakin ingin menghapus transaksi ini?</string>
+</resources>
